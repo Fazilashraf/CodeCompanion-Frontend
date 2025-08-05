@@ -1,0 +1,1 @@
+export const serverUrl = "https://codecompanion-backend-zlmu.onrender.com"
